@@ -1,0 +1,19 @@
+# Ignore SQLite DB inside pantrypal/
+pantrypal/db.sqlite3
+
+# Ignore keys folder inside pantrypal/
+pantrypal/keys/
+
+# Django & Python defaults
+__pycache__/
+*.py[cod]
+*.log
+
+# Virtual environments
+venv/
+env/
+
+# OS & editor
+.DS_Store
+.vscode/
+.idea/

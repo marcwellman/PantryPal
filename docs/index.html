@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Group 13</title>
+</head>
+<body>
+  <h1>Group 13: PantryPal Report</h1>
+  
+</body>
+<body>
+    <h1>Introduction:</h1>
+    <p>Food waste is a pervasive problem affecting households worldwide, with approximately one-third of all food produced for human consumption going to waste. 
+        This alarming statistic prompted us to envision a platform that leverages technology to combat food wastage at its roots. Our web app allows users to catalog 
+        the contents of their kitchen, transforming their surplus ingredients into delectable recipes and encouraging a more mindful approach to consumption.
+    </p>
+    <p>
+        Beyond mitigating food waste, our platform integrates social media features, fostering a vibrant community of like-minded individuals passionate about 
+        sustainable living and culinary exploration. Users can connect, share, and inspire one another by showcasing the inventive recipes they create from their available 
+        ingredients. This social aspect not only strengthens the collective commitment to reducing waste but also transforms cooking into a shared experience that transcends 
+        geographical boundaries.
+    </p>
+    <p>
+        As far as management, we each volunteered to implement different part of the project and checked in regularly with each other to make sure we were on track or that no
+        was blocked from achieving their goal!  This relaxed management style was perfect for this project because of it's relatively small size and the great communication 
+        skills our team has demonstrated all year.
+    </p>
+
+</body>
+<body>
+    <h1>Literature Review:</h1>
+    <p>There is an increasing need for pantry organization with how much food people store in their homes these days.
+        One of our functions in PantryPal is to do just that. The article "Current Use and Demand for Digital Tools to
+        Enhance Food Pantry Management: Findings from a Nationwide Survey" explains this exact need which can be found at
+        https://www.tandfonline.com/doi/full/10.1080/19320248.2023.2228728. Another article "Cloud Firestore Inventory
+        Solution at a University Food Pantry" describes how helpful digital organization and checking of univeristy pantries
+        can help them know when and what foods to restock so they are never out. The article can be found at
+        https://www.proquest.com/docview/2640242293?pq-origsite=gscholar&fromopenview=true</p>
+    <p>
+        Another accomplishment of our website is to generate recipes that use these ingredients people have
+        to reduce waste from unused ingredients which is a problem that has been tackled before by
+        https://scholarcommons.scu.edu/cseng_senior/211/, which is a senior project by students at Santa Clara
+        University. What makes our website different is that we implemented a social media aspect to it which allows
+        users to follow each other to see what recipes others are making. This makes the website more fun to use
+        as well as collaborative to find recipes from other people and not just our app generated ones.
+    </p>
+</body>
+<body>
+    <h1>Software Technologies</h1>
+    <p>For this project, our group decided to use a Django backend, with a Bootstrap frontend.
+        We believed that this would be the best way to create a web application that would be
+        easy to use and look good. We also decided to use a SQLite database, as it is the built
+        in database for Django, and we believed that it would be the easiest to use. We also
+        decided to use Python as our primary programming language. There are a few uses of 
+        Javascript for HTML formatting, but the majority of the code is in Python.</p>
+
+        <p>For the Login and Registration pages, we used the built in Django authentication system,
+        as it is a simple way to create this feature.</p>
+
+        <p>For image processing, we use Pillow. This is an open source library that is used for many
+        different apps worldwide.</p>
+
+        <p>To create each page, we used Django's App builder functionality, which creates a skeleton
+        for each page. We sectioned these apps into these categories: Feed, Pantry, Recipes, Users,
+        and the main app that references these apps.</p>
+
+        <p>For the GPT Integration for the Recipe Generator, we used OpenAI's GPT3.5 API to generate
+        recipes. We used the food items that users enter in to their pantry, and then aggregate them
+        into a specially formatted list to make it easier for GPT to read. We then take the output,
+        parse it through a JSON parsing algorithm, and then display the recipe with the title and
+        steps on the page.</p>
+
+        <p>Using these technologies, we built the app that you see on this github today. There are many
+        other ways to go about building a similar website, but we believed that this was the best
+        way to go about it.
+
+
+    </p>
+</body>
+<body>
+    <h1>Project Lifecycle:</h1>
+    <p>Our project was developed following the Agile methodology. In other words, our team members contributed to the
+        product iteratively, implementing features in the simplest way possible and building up to the final version.
+        The whole project was developed over the course of a month. The first feature to be implemented was the user
+        login and signup functionality. This feature was significant because it allowed us to move forward with 
+        developing the other features that required users to have accounts. The next feature that our team worked on
+        was the pantry tracking and recipe generator. These were both implemented in the simplest way possible to 
+        ensure their functionality before improving their design. The last of our features to be implemented was the 
+        social media component, as the posts consisted of the information received from recipe generation. Once these 
+        core features were complete, the next phase of development was UI focused. In this stage, team members focused
+        on improving the design and usability of the web application one page at a time. Once the recipe generation,
+        pantry, social media feed, and profile page were up to the standards of the team, there were only small changes 
+        left to make to unify the design across the application.
+    </p>
+</body>
+<body>
+    <h1>Requirements:</h1>
+    <p>Our goal is to help our users eliminate food waste by trying out new recipes that will utilize the ingredients they currently have.
+        As a result, the MMFs that we implemented in our application are pantry tracking, recipe generation, and social media posting. 
+        Furthermore, our first feature is a virtual pantry that allows users to track the food that they currently have on hand so that nothing 
+        will be forgotten and fall through the cracks until it has gone bad. The next feature is a way to generate a new recipe to try that uses 
+        the ingredients that the user has saved to their pantry. Lastly, we also include a social media aspect where users can post the recipes 
+        that they use to share with friends and see what others are making as well. To ensure our application effectively executes all of these features, 
+        our application should include the following functional requirements. Users should be able to:
+        <ul>
+            <li>Create an account.</li>
+            <li>Login to an existing account.</li>
+            <li>Edit their profile.</li>
+            <li>Add items to the pantry.</li>
+            <li>Delete items from the pantry.</li>
+            <li>Use the items saved in the pantry to generate a new recipe.</li>
+            <li>Delete a generated recipe.</li>
+            <li>Create a new post for a recipe.</li>
+            <li>Follow other accounts.</li>
+            <li>Unfollow other accounts.</li>
+            <li>View the posts of everyone you are following in the feed.</li>
+        </ul>
+        Additionally, to assess the performance of our application, the system should also follow these non-functional requirements.
+        <ul>
+            <li>Speed: The system should respond to user input quickly. This is especially important for the recipe generation which should
+                complete within a minute of sending the request.
+            </li>
+            <li>Usability: The application should be intuitive and easy to use so that any new user can log in and understand how to 
+                use the pantry and generate recipes.
+            </li>
+            <li>Capacity: The system should be able to handle a large amount of data for the feed and for each account so that users are able 
+                to track as many items in their pantry as they need without suffering any consequences in the performance of the application.
+            </li>
+        </ul>
+        All of these requirements should ensure a positive user experience for our application. To identify the most important aspects of our application, 
+        we first met as a team and discussed the problem that we were trying to solve. From there, we narrowed down our ideas until we felt that we had come up with 
+        the most essential aspects of our solution that we wanted to implement.
+    </p>
+</body>
+<body>
+    <h1>Design:</h1>
+    <iframe frameborder="0" style="width:100%;height:511px;" src="https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Untitled%20Diagram.drawio#R7Vlbc9o4FP41TJ%2FI2BY28BggTTvTnc0ku9vuo7CFUWNbXkkOkF%2B%2FRxcb31hINrS00yfkY13Pd853PuEBmqfbW47z9W8sIsnAc6LtAC0GnuciJ4AfZdkZyyQYG0PMaWQ77Q0P9JlYo2OtBY2IaHSUjCWS5k1jyLKMhLJhw5yzTbPbiiXNVXMck47hIcRJ1%2FqZRnJtT%2BGN9%2FYPhMbrcmU3mJo3KS4725OINY7YpmZCNwM054xJ00q3c5Io55V%2BMePeH3hbbYyTTJ4yYLx9egifnu6D5w%2FYJXJWfHn8OrSzPOGksAdefMVZzMCmsRz%2BRclmOGeZ5CxJCLdHkbvSP5s1leQhx6F63kAMDNBsLdMEnlxoYpEbVFZ0S2AjM7se4ZJsDx7ErdwDcUVYSiTfQRc7AI1HZogNKR9ZD29qAFnTuoZNacM2JOJq5r3XoGEd9wIneh0n%2FimUq5yPmSR8pXzjOZ%2FJUoCroLWgIk%2FwTkDzPQGneLCqc4czc8gb%2BKUQ8dqKM3jt3JOQ5mrkLckIx5KyrIMDZ0UWKQ8vHPDyEVTeAgTUBMEbd0Fwgx4UpudCAXVQ6DiJZNG14gR4ChMsBA2bfmk60QwnUYcgWj6CJVjBQ3I8zSTmMZHHIqnr85pP%2FR6XljZOEgiOp%2BZ2%2B%2FxsV7hjFA6yh7SExkI6GregMse0o%2BpM05poNGpN5LUmMn7oTKRhr479%2BkgYdSJhVtBEbXCJw8chUUnVjgxA%2BRNeQvFq0ldC40xFC1GZDAaVMxSqw7V9kdIoUnPMOBH0GS%2F1fCp4cnU4fVx%2FNvAX%2F5V0tnTZwfuCUQ%2B0wxF%2FMEOdKwf5qAFEyVSvDZSyC1utBDkLdP4BKm3BBbU0V80iTa5DyerIaBTvGHCtokm0WDIpWdoDnWQtVmSFTGhG5pWScN6GKifNbEBOlylRT1YH5yLKyQUTpf%2BLKL8hUU47kTDnBEulPhwchgCy1DokAPJEsyXkYRCr1goUShapXkyutdIpIEtFb18c6Y6gR1KhxbuODCN2errHRuLoLXCte%2FqnTfGj7pMzATT7U9D55Dide006dy%2BdzstbXC3Cbud3KisNbM6mUsVG6lJljDB4Dwui72tVdL2rB6VDM3iV9mvhsjqEO%2BDziHB0XBEvDaF9WlYGUAqxprnfTVmwdmFuqK7%2FNrUhCJoM4E57ZLTbQ2UuOld5cLt3wtPqgwC2kt%2BnbHgnlg3X6UfjV914WYh0b7y3d3%2BAAV35Jl2jKnd5eXmND19ef6SEnfgN16Oee2%2FZpZGvztnytXvdOS1fLyoxv6ug84Mj%2BXRqYgZuS%2Bu3M%2Fzcidm9P92CW4TJRiiXUmVmW0uVcgyKasxJBNpO1eYApyrnsqXIq5j40SWWyZWDyT0EkeVOxw0IL%2F%2FO7AZvTQBExcMX9XDll49%2F2576YbGt91zsXkwcl33Ba5P8aISupmPf9x2o4R4ajfxX1u1p809TNIGAc0aeP0Fj5Dn%2B5NuSxbgTN%2FdEFjwT%2B2qtC3lZwn8KBgiOMQBo8Cb6l3%2FL6vtHx5D8iuk97FEL%2FilY%2BWJotNG1Em7TfKv9Xb4va8M1D5UQCyEusP6yB5gBitCgOOY4LReCjZu1zLBOsACAshknQnL2SOYsUX%2FfLTKmFNtsRZOkZTo9nvokY5%2By%2BV8CsPXxqbqc1Zgp6Pv69Ir7GjzuPw%2BaYNl%2FZEU3%2FwI%3D"></iframe>
+    <iframe frameborder="0" style="width:100%;height:663px;" src="https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Untitled%20Diagram.drawio#R7VtZc%2BI4EP41PDKFD448EphMtjZTlZrM1NY8CluANrLllQWE%2FPptnb5wwmyGrEPyArjVOru%2FPtSmF8yShy8cZeuvLMa05w%2Fih14w7%2Fm%2BFwxG8CUpe02ZjMaasOIkNkwF4Y48YkMcGOqGxDivMArGqCBZlRixNMWRqNAQ52xXZVsyWp01QyvcINxFiDapf5FYrM0u%2FHFBv8ZktbYze6ML3ZIgy2x2kq9RzHYlUvC5F8w4Y0L%2FSh5mmMrDs%2Bei%2B121tLqFcZyKozo83E229NtP72s6n2RkNNuFj30zyhbRjdlwzx9RGO9yyWBYWLXYm6MY%2FbNhtqGfK0FNgSH0MhD2ZdEOv1by%2B4bt%2Bjd4q%2FRhjnOySuUPsuIosXPAYvU0uoc5JzejL%2FCDpK9FQoHgwU9E5TjBPIJNYw6ELeaCgLimpiEhcSy7X3KY8hEt1FADeM4YSYVShuFlbziXY20E0%2FtQQ%2BeCs3s8Y5TBuPOUpXKUJaG0RjInBvPih1ZReE7AgAzMEiz4Hlhsh5HRiV2hUuGFoa1L6mT5kNHilRuqEDT8MLL%2BBbmPW%2BWeHRR6gviKwPlOB0ra%2BrEvWAakUJGkrPpGPFMnnqZa2HkWlnCFcVxSiEWdEWhZnbbmcpXWWNgpvPbZYrI9uC972FO%2FRYuvwWDk0uissQS1sW9Lxh1tqdY%2FQGnsSBGwOS6SZhtB0pVr3eSY56oBGMBMECaRoT7KI7rdq7W3IKSu%2FkoiDiUUL2UvBlxLqmyP1GeDYWNrPd88X6GEUGmlrzHdYjlqFXq7NRH4LkOR7LUDa%2F97sDA0Km78Q3gAGl54ABre4FTYsK6nC%2BD4E%2B%2Fz7oLjTjAws9D3y%2B13%2BAw%2BDeFzevsHfN5jEMQIJVJL0kWeVdd8piq9r6nmczp8MvPutfv1V1fhW5SqLXVVia9RYd%2BREJwsNkIpddnIZ2YTA1CYJHfmHlgixSttugpN5RowlZEo8CgOFqvglm0yNyZG0dqMZTutMc2Uxoi1m1SjiuOIZPJxhVPMjbt4b8iyzqLmLYbhsd7CPxnUgq5B7RbRt4G2%2Bd8oXWnECBkhFbhaoFxFSpzmFiA6KJqVsDgrYqmZ66nRkr8fREyqiAgujkTE5GSACLsDiG8NbegaHJ5NL5xC66sKq%2BcJusdFR1BhaoFi3AQ2Dsi5j4prKfxZuuI4Jljmxu%2FVq%2FhhFUNHx28nzEGG3QHRD21jOwuhp%2BO3HzoyqybblNzbTDxFCbZ%2BJc93jBsvsyQ8Fw5uFKkHzWxoaAOTplJLbQq%2FLCJByqQ43guCxlUA%2BUcn8acLy0bdAdB3nGQUibfjh5TCWAAZ16IadniRE4GNM3q%2FHiMIardW3v%2Be8R%2B60a2dO07jqSyJwFMEBi0nUfWwIEdNYyxnGbhjwnGjPlI7JJiCbXiEn1icWZsATGHxLGibp1461eGBQ7U0jgFlZFtd76GTNjPcypJAKQyYtCSXdgi9T9OrXGmpDRTW4omwbuX0QTQGUoJ3236BLkwaunDL2VYV0iySnZHiFqZEGjQUwQESsW82m%2FAxY7mMFPV1dZOrciWuA9a6EoJC3aAFpr2TFXZaAW6KhKZzz5XmKjrdjq5Wc9AffBp4o6AidFta%2B69KaV1pWO3BlkvIlk%2BiNRcdtiA2qey4CXHZt0X%2B%2BI2aEL8ZPpVMiMspVYHWxsPSNOg61xIjseG4GR6chS24eNYW%2BMNx1Rb4L9Ou04Pf7r6b4B8eCf4WK%2F2B%2FV%2FThWbxqIR9k98ekR4v2EacB%2BRL7%2Bu0QN4L%2FElFaEHnEe%2BfA%2BJ1XPAB%2BZcqQ7OIVYJ8vfh5FpD2n%2FXik6Aa0XffiR%2BqvHQG0oMPSL8qpJsVhB958bJOPXHX7%2B6oG796k4v2dZXpLNDfomMl9Ic25dxXpnzpHVN1zFr%2FE5qGLl8P2lcoPpL7VzINT94PHrQBlKFY5%2Fbnc6nnP32pJ%2B%2F0Jhe%2F0wbYUV7tSi849BpgZ1Bv%2F87xgfpXQX3QTPhKqH%2Fm9t%2BUAmNnBKoZQZ1dVQcckzYZ53gXGDxdJlQXA6PwZXr4EjMBj8UfjDR78Tet4PO%2F"></iframe>
+    <p>
+        Our design decisions were to keep the different pages on the website to be handled by their own specific classes
+        because that made the most sense for organization purposes. We also needed to use the GPT 3.5 api outside service
+        because it made the most sense for recipe generation, we just had to formulate the input in a highly organized
+        and structured way so that the output was what we wanted. We also needed to use GCP because that was how we hosted
+        the website and stored the database of user information. This worked well for users to interact with each other
+        so they can see their friends' posts.
+    </p>
+</body>
+<body>
+    <h1>Testing:</h1>
+    <p>Our testing strategy utilized both black box and white box testing. Most of our black box testing was regression
+        testing. Meaning, each time we implemented a new feature we would test each of our previously implemented features
+        to ensure they still worked. For example, when we changed the model of the pantry item to allow for better recipe
+        generation we ensured that items were still able to be added and deleted correctly. The first time this test was
+        run we realized we had instances of pantry items based on different models causing an error. To fix this we deleted
+        our database and regenerated it. After running the test again we were able to add and delete items appropriately,
+        so we continued our development.</p>
+    <p>
+        We also tested each feature thoroughly using acceptability testing to make sure all
+        features worked the way we intended. An example of this was when we implemented the following page we tested to make
+        sure following another user added them to the following list and unfollowing the user added them to the unfollowing
+        list. The first time we tested this we noticed that the unfollowing list did not update properly when a previously
+        unfollowed user was followed. This made us go back and refactor the feature. After fixing it we re-did the test,
+        and it passed allowing us to continue on to other features.
+        </p>
+    <p>Our whitebox testing was mostly done through unit testing
+        using Django TestCase. These tests were focused on ensuring the models we designed for each of the components were
+        functional and effective. For example, one of our unit tests tested removing a follower from another user's following
+        list. This test checked to make sure our functions were acting on the correct instances of a model. This test passed
+        giving us certainty that changes made to models on one page of the app were made globally, not just to a local copy
+        of the model.
+        </p>
+    <p>Testing, encompassing black box regression and white box unit testing, ensured the reliability of
+        our application by identifying and resolving issues at both functional and structural levels, ultimately ensuring
+        a thorough development process and delivering a high-quality final product. The testing approach provided confidence
+        in implementing new features, addressing challenges, and refining the application.
+    </p>
+</body>
+</html>
